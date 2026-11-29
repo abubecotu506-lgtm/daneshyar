@@ -1,0 +1,18 @@
+name = "daneshyar-studio"
+main = "server.js"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/telegram/*"]
+
+[ai]
+binding = "AI"
+
+# After creating your own Cloudflare D1 database, add this block with its REAL ID:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "daneshyar-db"
+# database_id = "YOUR-OWN-DATABASE-ID"
